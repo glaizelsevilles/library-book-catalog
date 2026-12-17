@@ -6,6 +6,7 @@ It is a full stack development where in it has a front end the react and the bac
 library-book-catalog
  - client
  - server
+ - README.md
 
 # Setup Commands
 - Step 1: Set Up the Backend server

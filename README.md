@@ -1,18 +1,20 @@
-# I created a library book catalog
+# Library Book Catalog
 
-It is a full stack development where in it has a front end the react and the backend which is the express
+I created a Library Book Catalog. It is a full-stack application with React as the frontend and Express as the backend.
 
-# Project Structure 
-library-book-catalog
- - client
- - server
- - README.md
+# Project Structure
+
+- library-book-catalog
+  - client
+  - server
+  - README.md
 
 # Setup Commands
-- Step 1: Set Up the Backend server
-- Go to the c folder directory in the file manager create there a new folder named library-book catalog
-- Next is open it the folder in vscode or any that suits you
-- next is create an mkdir server in the terminal
+
+# Step 1: Set up the backend server
+- Go to the C: drive in File Explorer and create a new folder named library-book-catalog.
+- Next, open the folder in VS Code (or any editor that suits you).
+- Run mkdir server in the terminal.
 - cd server
 - npm init -y
 - npm install express cors
@@ -20,25 +22,25 @@ library-book-catalog
 - npx tsc --init
 - npm run dev
 
-
-
-
-- Step 2: Set up the Client Server
-- Open a new terminal either powershell or bash
-- cd C:\ library-book-catalog
+# Step 2: Set up the client server
+- Open a new terminal (PowerShell or Git Bash).
+- cd C:\library-book-catalog
 - npm create vite@latest client -- --template react-ts
 - cd client
 - npm install
 - npm run dev
 
+# Set up tsconfig.json and package.json on the server side
+- Set up tsconfig.json and package.json.
 
-# Set up the tsconfig.json and the package.json in server side
-- set up the tsconfig.json and the package.json
+#Create App.css and App.jsx
+- Create App.css and App.jsx on the client side.
+- Put the code I wrote into those files.
 
-# Create the app.css and app.jsx 
--  create the app.css and app.jsx in client side
--  input the codes there that I write
+# Run both backend and frontend
+- Run npm run dev on the server side.
+- Run npm run dev on the client side.
 
-# RUN both backend and front end 
-- npm run dev in the server side
-- npm run dev in the client side
+# API Base URL
+- http://localhost:3000/api/books
+- http://localhost:3000/api/books/1

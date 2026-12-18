@@ -33,7 +33,7 @@ I created a Library Book Catalog. It is a full-stack application with React as t
 # Set up tsconfig.json and package.json on the server side
 - Set up tsconfig.json and package.json.
 
-#Create App.css and App.jsx
+# Create App.css and App.jsx
 - Create App.css and App.jsx on the client side.
 - Put the code I wrote into those files.
 
